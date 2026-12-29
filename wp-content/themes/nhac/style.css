@@ -1,0 +1,1486 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+html{
+    scroll-behavior:smooth;
+}
+
+
+body{
+    font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+    background:#fff;
+    color:#333;
+    line-height:1.6;
+}
+
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+
+a{
+    color:#2882bc;
+    text-decoration:none;
+}
+
+
+a:hover{
+    color:#1abc9c;
+}
+
+
+ul{
+    list-style:none;
+}
+
+
+.clear{
+    clear:both;
+}
+
+
+/* ==========================
+   CONTAINER
+========================== */
+
+
+.wrap{
+
+    max-width:1200px;
+    width:100%;
+    margin:auto;
+    padding:0 20px;
+
+}
+
+
+
+/* ==========================
+   HEADER
+========================== */
+
+
+.header-top{
+
+    background:#fff;
+
+    height:auto;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #eee;
+
+}
+
+
+
+.header-top .logo{
+
+    float:left;
+    display:block;
+    width:120px;
+
+    height:50px;
+
+    background:url(images/logo.png)
+    center no-repeat;
+
+    background-size:contain;
+
+    text-indent:-9999px;
+
+}
+
+
+
+#search-form{
+
+    float:left;
+
+    margin-left:50px;
+
+    margin-top:5px;
+
+}
+
+
+
+#search-form #s{
+
+    width:420px;
+
+    height:42px;
+
+    padding:0 15px;
+
+    border:
+
+    1px solid #ddd;
+
+
+    border-radius:25px;
+
+    outline:none;
+
+    font-size:14px;
+
+}
+
+
+
+#search-form #search-sb{
+
+
+    width:45px;
+
+    height:42px;
+
+
+    border:none;
+
+
+    background:#1abc9c
+    url(images/searchicon.png)
+    center no-repeat;
+
+
+    border-radius:50%;
+
+    margin-left:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+.login-box{
+
+    float:right;
+
+    margin-top:12px;
+
+}
+
+
+
+.login-box a{
+
+    font-size:14px;
+
+    font-weight:bold;
+
+}
+
+
+
+/* ==========================
+ MENU
+========================== */
+
+
+.header-menu{
+
+    width:100%;
+
+    background:#222;
+
+}
+
+
+
+#h-menu ul{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+
+
+#h-menu li{
+
+    position:relative;
+
+}
+
+
+
+#h-menu a{
+
+    display:block;
+
+    padding:15px 22px;
+
+    color:#fff;
+
+    font-size:14px;
+
+    text-transform:uppercase;
+
+}
+
+
+
+#h-menu a:hover,
+
+#h-menu .current_page_item a{
+
+
+    background:#1abc9c;
+
+}
+
+
+/* dropdown */
+
+
+#h-menu li ul{
+
+    display:none;
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:220px;
+
+    background:#222;
+
+    z-index:999;
+
+}
+
+
+
+#h-menu li:hover ul{
+
+    display:block;
+
+}
+
+
+
+#h-menu li ul li{
+
+    width:100%;
+
+}
+
+
+
+/* ==========================
+ CONTENT
+========================== */
+
+
+.content-wrap{
+
+    margin-top:25px;
+
+}
+
+
+.content{
+
+    width:calc(100% - 330px);
+
+    float:left;
+
+}
+
+
+
+.sidebar{
+
+    width:300px;
+
+    float:right;
+
+}
+
+
+
+.ctitle{
+
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    padding-bottom:10px;
+
+    border-bottom:
+
+    2px solid #1abc9c;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* sidebar */
+
+
+.sbox{
+
+    width:100%;
+
+    margin-bottom:20px;
+
+}
+
+
+.sbox .stitle,
+.widget h3{
+
+
+    background:#1abc9c;
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:5px;
+
+    font-size:16px;
+
+}
+
+
+.widget ul li{
+
+
+    padding:8px 0;
+
+    border-bottom:1px solid #eee;
+
+}
+
+
+
+
+/* ==========================
+ TABLET
+========================== */
+
+
+@media(max-width:900px){
+
+
+.content{
+
+    width:100%;
+
+    float:none;
+
+}
+
+
+
+.sidebar{
+
+    width:100%;
+
+    float:none;
+
+}
+
+
+
+#search-form{
+
+    margin-left:20px;
+
+}
+
+
+
+#search-form #s{
+
+    width:300px;
+
+}
+
+
+}
+
+
+
+/* ==========================
+ MOBILE
+========================== */
+
+
+@media(max-width:600px){
+
+
+.wrap{
+
+    padding:0 15px;
+
+}
+
+
+
+/* header */
+
+
+.header-top{
+
+    text-align:center;
+
+}
+
+
+
+.header-top .logo{
+
+    float:none;
+
+    margin:auto;
+
+}
+
+
+
+#search-form{
+
+    float:none;
+
+    margin:15px 0 0;
+
+    display:flex;
+
+}
+
+
+
+#search-form #s{
+
+    width:calc(100% - 55px);
+
+}
+
+
+
+.login-box{
+
+    float:none;
+
+    margin-top:15px;
+
+}
+
+
+
+/* menu */
+
+
+#h-menu ul{
+
+    display:block;
+
+}
+
+
+
+#h-menu li{
+
+    width:100%;
+
+}
+
+
+
+#h-menu a{
+
+    padding:12px 15px;
+
+}
+
+
+
+#h-menu li ul{
+
+    position:static;
+
+    width:100%;
+
+}
+
+
+/* content */
+
+
+.content-wrap{
+
+    margin-top:15px;
+
+}
+
+
+}
+/* ==========================
+   MUSIC LIST MODERN
+========================== */
+
+
+.mlst{
+
+    width:100%;
+
+}
+
+
+.mlst li{
+
+    display:flex;
+
+    align-items:center;
+
+    width:100%;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    background:#fff;
+
+    border-radius:10px;
+
+    border:1px solid #eee;
+
+    transition:.3s;
+
+}
+
+
+
+.mlst li:hover{
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+    transform:translateY(-2px);
+
+}
+
+
+
+/* nút play */
+
+
+.mlst li:before{
+
+    content:"▶";
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    width:40px;
+
+    height:40px;
+
+
+    margin-right:15px;
+
+
+    background:#1abc9c;
+
+    color:#fff;
+
+
+    border-radius:50%;
+
+
+    font-size:14px;
+
+}
+
+
+
+/* thông tin bài hát */
+
+
+.info-song{
+
+
+    flex:1;
+
+    overflow:hidden;
+
+}
+
+
+
+.info-song h3{
+
+
+    font-size:15px;
+
+    font-weight:bold;
+
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+
+}
+
+
+
+.info-song span{
+
+
+    color:#999;
+
+    font-size:13px;
+
+}
+
+
+
+.info-song p{
+
+
+    color:#666;
+
+    font-size:12px;
+
+}
+
+
+
+/* lượt xem */
+
+
+.view{
+
+
+    font-size:12px;
+
+    color:#999;
+
+}
+
+
+
+/* ==========================
+ SIDEBAR MUSIC
+========================== */
+
+
+.slst li{
+
+
+    display:flex;
+
+    padding:10px 0;
+
+    border-bottom:1px solid #eee;
+
+
+}
+
+
+
+.slst .info-music{
+
+
+    width:calc(100% - 50px);
+
+}
+
+
+
+.slst a:first-child{
+
+
+    font-weight:bold;
+
+    font-size:14px;
+
+}
+
+
+
+.slst .sview{
+
+
+    font-size:11px;
+
+    color:#999;
+
+}
+
+
+
+/* ==========================
+ SONG DETAIL
+========================== */
+
+
+.song_info{
+
+
+    background:#fff;
+
+    padding:15px;
+
+    border-radius:10px;
+
+
+}
+
+
+.song_info h2{
+
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    border-bottom:2px solid #1abc9c;
+
+    padding-bottom:10px;
+
+}
+
+
+
+.song_info #lyric{
+
+
+    background:#fafafa;
+
+    padding:15px;
+
+    border-radius:8px;
+
+
+    height:250px;
+
+    overflow:auto;
+
+
+    line-height:1.8;
+
+}
+
+
+
+/* ==========================
+ BUTTON TAG
+========================== */
+
+
+.links_lst a{
+
+
+    border-radius:20px;
+
+    padding:7px 15px;
+
+    margin:3px;
+
+    background:#1abc9c;
+
+    color:#fff;
+
+    display:inline-block;
+
+}
+
+
+
+/* ==========================
+ PAGINATION
+========================== */
+
+
+#pagination{
+
+    text-align:center;
+
+    margin:20px 0;
+
+}
+
+
+
+#pagination a,
+#pagination .current_page{
+
+
+    display:inline-block;
+
+    padding:8px 14px;
+
+    margin:3px;
+
+    border-radius:20px;
+
+    border:1px solid #ddd;
+
+
+}
+
+
+
+#pagination .current_page{
+
+
+    background:#1abc9c;
+
+    color:#fff;
+
+    border-color:#1abc9c;
+
+}
+
+
+
+/* ==========================
+ FIX VIDEO PLAYER
+========================== */
+
+
+.video-container{
+
+
+    position:relative;
+
+    padding-bottom:56.25%;
+
+    height:0;
+
+    overflow:hidden;
+
+
+    border-radius:10px;
+
+
+}
+
+
+
+.video-container iframe,
+.video-container video{
+
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    left:0;
+
+    top:0;
+
+}
+
+
+
+
+/* ==========================
+ FIX MOBILE MUSIC
+========================== */
+
+
+@media(max-width:600px){
+
+
+
+.mlst li{
+
+
+    padding:10px;
+
+}
+
+
+
+.mlst li:before{
+
+
+    width:35px;
+
+    height:35px;
+
+    margin-right:10px;
+
+}
+
+
+
+.info-song h3{
+
+
+    font-size:14px;
+
+}
+
+
+
+.info-song span{
+
+
+    font-size:12px;
+
+}
+
+
+
+.view{
+
+
+    display:none;
+
+}
+
+
+
+.tabs li a{
+
+
+    padding:8px 12px;
+
+    font-size:12px;
+
+}
+
+
+
+.song_info h2{
+
+
+    font-size:18px;
+
+}
+
+
+
+}
+
+
+
+/* ==========================
+ FIX FOOTER
+========================== */
+
+
+.footer{
+
+
+    margin-top:40px;
+
+    background:#f8f8f8;
+
+    padding:25px 15px;
+
+    min-width:0;
+
+    width:100%;
+
+
+    line-height:normal;
+
+    text-align:center;
+
+
+}
+
+
+
+/* ==========================
+ FLOAT CLEAR
+========================== */
+
+
+.content-wrap:after,
+.wrap:after,
+.mlst:after{
+
+    content:"";
+
+    display:block;
+
+    clear:both;
+
+}
+
+/* Tab tuần tháng năm */
+.tabx {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+    display: flex;
+    width: 100%;
+}
+
+.tabx li {
+    flex: 1;
+    margin-right: 5px;
+}
+
+.tabx li:last-child {
+    margin-right: 0;
+}
+
+.tabx li a {
+    display: block;
+    text-align: center;
+    padding: 8px 0;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 3px;
+}
+
+.tabx li.active a {
+    background: #ff6600;
+    color: #fff;
+    border-color: #ff6600;
+}
+
+.tabx li a:hover {
+    background: #ff6600;
+    color: #fff;
+}
+
+/* ==========================
+   FIX PAGE SIDEBAR
+========================== */
+
+#page-layout {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+/* Nội dung Page */
+#page-content {
+    width: calc(100% - 330px);
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+/* Sidebar */
+#page-layout > .sidebar {
+    width: 300px;
+    min-width: 300px;
+    flex: 0 0 300px;
+    float: none;
+}
+
+/* Nội dung bài viết */
+#page-content .post {
+    width: 100%;
+    min-width: 0;
+}
+
+#page-content .entry {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Không cho ảnh/video/iframe làm vỡ layout */
+#page-content img,
+#page-content iframe,
+#page-content video,
+#page-content embed,
+#page-content object {
+    max-width: 100%;
+}
+
+
+/* ==========================
+   ALBUM TRONG PAGE
+========================== */
+
+#page-content .album-box {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+#page-content .album-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+#page-content .album-item {
+    min-width: 0;
+}
+
+#page-content .album-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+#page-content .album-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 900px) {
+
+    #page-layout {
+        display: block;
+    }
+
+    #page-content {
+        width: 100%;
+    }
+
+    #page-layout > .sidebar {
+        width: 100%;
+        min-width: 0;
+        margin-top: 25px;
+    }
+
+    #page-content .album-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 600px) {
+
+    #page-layout {
+        margin-top: 15px;
+    }
+
+    #page-content {
+        width: 100%;
+    }
+
+    #page-layout > .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #page-content .album-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+}
+
+/* =====================================
+   NAMLS MP3 FIXED PLAYER
+===================================== */
+
+.namls-player {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999999;
+    background: #ffffff;
+    box-shadow: 0 -3px 20px rgba(0,0,0,.12);
+    border-top: 2px solid #1abc9c;
+    transform: translateY(110%);
+    visibility: hidden;
+    transition: transform .3s ease, visibility .3s;
+    font-family: inherit;
+}
+
+.namls-player.active {
+    transform: translateY(0);
+    visibility: visible;
+}
+
+.namls-player-inner {
+    max-width: 1400px;
+    min-height: 82px;
+    margin: auto;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* THÔNG TIN BÀI HÁT */
+
+.namls-track-info {
+    width: 25%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.namls-track-info img {
+    width: 55px;
+    height: 55px;
+    border-radius: 6px;
+    object-fit: cover;
+    background: #eee;
+    flex-shrink: 0;
+}
+
+.namls-track-text {
+    min-width: 0;
+}
+
+#namls-title {
+    font-weight: 700;
+    font-size: 14px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: #222;
+}
+
+#namls-artist {
+    color: #888;
+    font-size: 12px;
+    margin-top: 4px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/* ĐIỀU KHIỂN */
+
+.namls-controls {
+    flex: 1;
+    min-width: 0;
+}
+
+.namls-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 7px;
+}
+
+.namls-player button {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    color: #555;
+    font-size: 19px;
+    padding: 5px;
+    line-height: 1;
+}
+
+.namls-player button:hover,
+.namls-player button.selected {
+    color: #1abc9c;
+}
+
+.namls-player .namls-main-play {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #1abc9c;
+    color: #fff;
+    font-size: 17px;
+}
+
+.namls-player .namls-main-play:hover {
+    background: #16a085;
+    color: #fff;
+}
+
+.namls-progress {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.namls-progress span {
+    font-size: 11px;
+    color: #888;
+    min-width: 36px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+.namls-progress input {
+    flex: 1;
+    min-width: 0;
+    height: 4px;
+    accent-color: #1abc9c;
+    cursor: pointer;
+}
+
+/* ÂM LƯỢNG */
+
+.namls-extra {
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.namls-extra input {
+    width: 90px;
+    accent-color: #1abc9c;
+    cursor: pointer;
+}
+
+/* NÚT PLAY TRONG DANH SÁCH */
+
+.mlst li {
+    position: relative;
+}
+
+.namls-list-play {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background: #1abc9c;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    margin-right: 12px;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+.namls-list-play:hover,
+.namls-list-play.playing {
+    background: #16a085;
+    color: #fff;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .namls-player-inner {
+        padding: 9px 12px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .namls-track-info {
+        width: calc(100% - 90px);
+    }
+
+    .namls-track-info img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .namls-controls {
+        order: 3;
+        width: 100%;
+        flex: none;
+    }
+
+    .namls-buttons {
+        gap: 25px;
+        margin-bottom: 5px;
+    }
+
+    .namls-extra {
+        width: 80px;
+        gap: 5px;
+    }
+
+    .namls-extra input {
+        display: none;
+    }
+
+    .namls-player-inner {
+        min-height: auto;
+    }
+
+    .namls-list-play {
+        width: 30px;
+        height: 30px;
+        margin-right: 8px;
+    }
+
+}
+
+/* Chừa chỗ khi player xuất hiện */
+
+body.namls-player-active {
+    padding-bottom: 105px;
+}
+
+@media (max-width: 650px) {
+    body.namls-player-active {
+        padding-bottom: 145px;
+    }
+}
+
+/* Ẩn nút Play cũ của theme */
+.mlst li::before {
+    display: none !important;
+}
+
+/* Nút Play mới */
+.mlst li .namls-list-play {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    margin: 0 12px 0 0;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #1abc9c;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.mlst li .namls-list-play:hover {
+    background: #16a085;
+}
+
+.mlst li .namls-list-play.playing {
+    background: #16a085;
+}
